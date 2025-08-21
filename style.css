@@ -1,0 +1,25 @@
+body{
+color:rgb(254, 254, 254);
+background : rgb(99, 184, 250);
+margin: 0px;
+
+}
+
+header{
+    border-bottom: solid 2px;
+    padding: 20px;
+    font-size: 26px
+}
+
+section{
+    background : rgb(151, 213, 248);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.chamada-texto{
+    margin-right: 5%;
+}
